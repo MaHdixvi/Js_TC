@@ -1,0 +1,19 @@
+[  
+     {
+        "id": 1,
+        "name": "mahdi",
+        "role":"manager"
+    }
+    ,
+    {
+        "id": 2,
+        "name": "matin",
+        "role":"manager"
+    }
+    ,
+    {
+        "id":3,
+        "name": "erfan",
+        "role":"manager"
+    }
+] 

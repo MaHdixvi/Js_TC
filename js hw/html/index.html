@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      media="screen"
+      href="/css/style.css"
+    />
+    <link rel="stylesheet" href="/node_modules/bootstrap/dist/css/bootstrap.min.css">
+  </head>
+  <body id="body">
+    <a class="btn btn-primary btn-lg " href="#" role="button"> </a>
+    <p class="paragraph" id="paragraph1"></p>
+
+    <span id="date"></span>
+    <ul id="list">
+    </ul>
+    <a href="#" class="introH hidden" onclick="reveal()">INTRO</a>
+    <p class="paragraphofintro">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officia culpa
+      atque veniam voluptates eius saepe, ducimus eveniet neque a harum nostrum
+      corporis maiores eaque vel impedit sed ea animi aperiam.
+    </p>
+    <div>
+      <input
+        type="text"
+        id="txtinpt"
+        onblur="highLightInput1(this)"
+        onfocus="highLightInput2(this)"
+      />
+      <button id="btn1">Button</button>
+      <button id="btn2">Button</button>
+      <span id="randint"></span>
+    </div>
+    <div class="color-1" id="c1">
+      <div class="color-2" id="c2"></div>
+    </div>
+    <span class="Timer">00:00:00</span>
+    <br />
+    <textarea name="inputtext" id="textarea" class="border" value=""></textarea>
+    <br />
+    <p id="textarea1">Hello</p>
+    <button type="button" id="myBtn">button</button>
+    <div id="output"></div>
+    <script src="../js/Scripts.js"></script>
+        <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
+</html>
