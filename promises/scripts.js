@@ -1,7 +1,10 @@
-//#region set timeout
+// //#region set timeout
 // setTimeout(() => {
 //   console.log("Hello");
 // }, 4000);
+// setTimeout(() => {
+//   console.log("Hello🙌");
+// }, 3000);
 // console.log("Hmmm");
 // console.log(":>");
 //#endregion
@@ -9,6 +12,8 @@
 // let greeting = (name) => {
 //   console.log(`my name is ${name}`);
 // };
+// var greeting2=greeting
+// greeting2("mahdi");
 // const userinfo = (firstName, lastName, callback) => {
 //   const fullName = firstName + lastName;
 //   callback(fullName);
@@ -17,7 +22,7 @@
 // userinfo("2","0",(age)=>console.log(age))
 // //#endregion
 // //#region promise
-// const hasmeeting = false;
+// const hasmeeting = true;
 // const meeting = new Promise((resolve, reject) => {
 //   if (hasmeeting) {
 //     const meetingDetail = {
@@ -26,8 +31,9 @@
 //       time: "20:00pm",
 //     };
 //     resolve(meetingDetail);
+    
 //   } else {
-//     reject();
+//     reject("Meeting is not happening");
 //   }
 // });
 // const addToCalender = (meetingDetail) => {
@@ -35,7 +41,7 @@
 //   return Promise.resolve(calender);
 // };
 // meeting
-//   .then(addToCalender, ()=>Promise.reject("meeting canceled... "))
+//   .then(addToCalender, function(rejmes){return Promise.reject(rejmes)})
 //   .then((res) => console.log(res))
 //   .catch((rej) => console.log(rej));
 // //#endregion
@@ -46,7 +52,7 @@
 //     resolve("promise2 happened");
 //   }, 3000);
 // });
-// Promise.all([promise1, promise2]).then((res) => console.log(res)).catch((rej)=>console.log(rej));
+// Promise.all([promise1, promise2.then((res)=>Promise.resolve(res))]).then((res) => console.log(res[0])).catch((rej)=>console.log(rej));
 //#endregion
 // //#region nested callback function:
 // function getMessage(callback) {
@@ -90,15 +96,15 @@ function FirstFunction(){
     setTimeout(()=>{
       console.log("FirstFunction excuted");
       resolve("accomplished");
-    },1000);
+    },3000);
   });
 }
-async function SecondFunction(){
+ async function SecondFunction(){
   console.log("secondFunction accomplished");
   let firstFunctionResult= await FirstFunction();
 
   console.log(firstFunctionResult);
 }
 SecondFunction();
-setTimeout(()=>{console.log("End")},4000)
+setTimeout(()=>{console.log("End")},2000)
 // //#endregion
