@@ -1,0 +1,29 @@
+const firstName = document.getElementById("FirstName");
+
+const lastName = document.getElementById("LastName");
+
+const jobTitle = document.getElementById("jobTitle");
+
+const frmSend = document.getElementById("frmSend");
+
+function SendData() {
+  var xhr =new XMLHttpRequest();
+
+  var params =
+    "firstName=" +
+    firstName.value +
+    "&" +
+    "lastName=" +
+    lastName.value +
+    "&" +
+    "jobTitle=" +
+    jobTitle.value;
+
+  xhr.open("POST", "https://jsonplaceholder.typicode.com/posts", true);
+
+  xhr.setRequestHeader('Content-type','application/x-www-form-urlencoded');
+
+  xhr.send(params);
+}
+
+frmSend.addEventListener('submit',SendData);
